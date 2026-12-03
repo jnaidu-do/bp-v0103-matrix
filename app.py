@@ -1,4 +1,0 @@
-def app(environ, start_response):
-    body = b"ok"
-    start_response("200 OK", [("Content-Type", "text/plain"), ("Content-Length", "2")])
-    return [body]

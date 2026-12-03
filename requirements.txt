@@ -1,3 +1,1 @@
 gunicorn>=23
-
-nonexistent-drill-package-xyz==1.0
